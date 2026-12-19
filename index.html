@@ -41,4 +41,117 @@ dialog.detail23[open]{display:flex;flex-direction:column;padding:0;overflow:hidd
 .detailOrderFoot23{flex:none;border-top:1px solid #eae5dc;padding:8px 12px 10px;background:white}.orderActions23{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.orderAct23{display:flex;flex-direction:column;align-items:center;gap:3px;border:1px solid #e5e0d8;border-radius:9px;padding:7px 2px;font-size:12px;white-space:nowrap}.orderAct23 svg{color:#96713c;width:19px;height:19px}.detailOrderFoot23 .deliver221{margin:7px 0 0;padding:11px;font-size:14px}.detailOrderFoot23 .delivery221{margin:7px 0 0}
 .goalHero23 h1{font-size:26px;margin:6px 0}.goalHero23 .row{justify-content:space-between}.salaryTap23{width:100%;display:flex;align-items:flex-start;flex-direction:column;text-align:left;gap:5px;padding:13px 0 0;margin-top:13px;border-top:1px solid #404040;background:transparent;color:#d6b479;border-radius:0}.salaryTap23 span{display:flex;justify-content:space-between;align-items:center;width:100%;font-weight:700;font-size:clamp(21px,6.7vw,30px);white-space:nowrap;letter-spacing:-.5px}.salaryTap23 i{font-style:normal;font-size:24px}.goalGrid23 article{padding:11px;margin:0;border:1px solid #ebe5da;min-width:0}.goalGrid23 article:nth-child(2){background:#f2eadd}.goalGrid23 h2{font-size:21px;overflow-wrap:anywhere;margin:7px 0 1px}.goalInfo23{font-size:13px}.goalInfo23 p{margin:5px 0}.goalChips23{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:8px 0}.goalChips23 button{border:1px solid #ebe5da;font-size:13px;padding:8px 3px}.goalTry23 h2{margin:0}.goalTry23 form input{flex:1;width:auto;margin:0}.goalTry23 .row .primary{width:auto;flex:1}.salaryDetail23 .row{padding:9px 0;border-bottom:1px solid #eee}.salaryDetail23 .row b{white-space:nowrap}.salaryDetail23 .row small{display:inline-block;margin-top:3px}.salaryDetail23 .payBalance23{margin-top:10px}
 @media(max-width:350px){.nav .navitem23{font-size:9px;letter-spacing:-.35px}.workTile23{padding:8px}.workTitle23 b,.workTask23 button{font-size:12px}.orderAct23{font-size:11px}}
-</style><main id="app">Đang mở 4LIFE…</main><nav class="nav" id="nav"></nav><dialog id="modal"></dialog><div id="toast" hidden></div><script src="app.js?v=2.3"></script></html>
+/* V2.4 — compact club interface, bronze / white / black. */
+.lifeTop24{display:flex;justify-content:flex-end;margin:0 0 4px;height:29px}
+.lifeTop24 button,.fc-menu24{display:flex;align-items:center;gap:5px;background:white;border:1px solid #e7e1d7;border-radius:8px;padding:4px 8px;color:#5e5952;font-size:12px;font-weight:600}
+.lifeTop24 svg,.fc-menu24 svg{width:17px;height:17px}
+.fc24{min-width:0;max-width:100%;font-size:14px}
+.fc24 h1{margin:2px 0 4px;font-size:24px;line-height:1.2}
+.fc24 h2{margin:10px 0 7px;font-size:16px}
+.fc24 h3{margin:14px 0 6px;font-size:14px}
+.fc24 article{border:1px solid #ebe6dd;border-radius:12px}
+.fc-header24{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 9px}
+.fc-brand24{display:block;color:#8a6a39;font-weight:700;letter-spacing:1px;font-size:11px}
+.fc-menu24{padding:9px;min-width:36px;justify-content:center;align-self:flex-start}
+.fc-tabs24{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;padding:5px;border:1px solid #e9e3d8;border-radius:12px;background:#eeebe5;margin-bottom:11px}
+.fc-tabs24 button{padding:9px 3px;font-weight:600;font-size:12px;white-space:nowrap;min-width:0;border-radius:7px;background:transparent;color:#625d55}
+.fc-tabs24 button.selected,.fc-switch24 button.selected,.fc-detailtabs24 button.selected{background:#171717;color:#e5c68e}
+.fc-line24{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0;padding:5px 0}
+.fc-line24>div{min-width:0}.fc-line24>b{white-space:nowrap}.fc-line24 h2{margin:4px 0}
+.fc-block24{display:block}.fc-right24{text-align:right;min-width:0}
+.fc-hero24{color:white!important;background:#171717!important;padding:16px!important;border:0!important}
+.fc-hero24 small{color:#e2d6c1}.fc-hero24 h1{font-size:clamp(25px,7vw,34px);color:#e1c28c;white-space:nowrap;margin:8px 0 10px;letter-spacing:-.5px}
+.fc-hero24 button{color:#e1c28c;background:#2b2925;font-size:12px;padding:7px 10px}
+.fc-hero24 progress{height:8px;margin:5px 0}
+.fc-neg24{color:#ffb5ae!important}
+.fc-overview24{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:8px 0 12px}
+.fc-overview24>button,.fc-overview24>div{border:1px solid #ebe6dd;border-radius:12px;min-width:0;text-align:left;padding:12px;background:white}
+.fc-overview24 small{display:block;font-size:12px;margin-bottom:6px}.fc-overview24 b{font-size:clamp(17px,5vw,23px);display:block;white-space:nowrap;color:#171717;line-height:1.35;letter-spacing:-.5px}
+.fc-accent24{background:#e8ddc8!important;color:#765629!important;font-weight:650}
+.fc24 button{max-width:100%}.fc24 .primary{background:#171717;color:#e6c890;font-size:14px}.fc24 .primary svg{color:inherit}
+.fc-empty24{text-align:center;padding:18px 8px!important;font-size:13px;color:#78726a}
+.fc-matchcard24{display:flex;width:100%;flex-direction:column;align-items:stretch;text-align:left;border-radius:13px;border:1px solid #ebe6dd;gap:4px;padding:12px;margin:6px 0;background:white}
+.fc-matchcard24>b{font-size:16px;line-height:1.35;overflow-wrap:anywhere}
+.fc-matchcard24 strong{font-size:18px;white-space:nowrap}
+.fc-date24{display:inline-block;background:#eee7da;color:#775a2f;border-radius:6px;padding:4px 7px;font-size:11px;line-height:1.3}
+.fc-status24{background:#f0ebe3;border-radius:7px;padding:5px 7px;font-size:11px;white-space:nowrap;color:#82622c}
+.fc-status24.ok{background:#e8f3eb;color:#176b45;font-weight:650}
+.fc-switch24{display:flex;gap:4px;align-items:center;flex:1;min-width:0;padding:4px;background:#ebe8e1;border-radius:9px}
+.fc-switch24 button{flex:1;min-width:0;padding:8px 3px;white-space:nowrap;color:#59554e;background:transparent;font-size:12px;border-radius:6px}
+.fc-sort24{display:flex;align-items:center;gap:5px;white-space:nowrap;font-size:12px;min-width:0}
+.fc-sort24 select{font-size:13px!important;min-height:30px;padding:4px 6px;margin:0;width:auto;max-width:145px}
+.fc-tablewrap24{overflow-x:auto;max-width:100%;background:white;border:1px solid #e8e2d7;border-radius:9px;-webkit-overflow-scrolling:touch;margin:5px 0 9px}
+.fc-table24{border-collapse:collapse;width:100%;min-width:330px;font-size:clamp(11px,3.2vw,13px);font-variant-numeric:tabular-nums;color:#171717;table-layout:auto}
+.fc-table24 th,.fc-table24 td{padding:11px 5px;text-align:center;white-space:nowrap;vertical-align:middle;line-height:1.3}
+.fc-table24 th{background:#171717;color:#d6b479;font-weight:700;font-size:12px}
+.fc-table24 tr:nth-child(2n){background:#f2f0eb}
+.fc-table24 tr:nth-child(2n+1){background:white}
+.fc-table24 th:nth-child(2),.fc-table24 td:nth-child(2){text-align:left}
+.fc-table24 td:nth-child(2){font-weight:650}
+.fc-name24{background:transparent;font:inherit;font-weight:650;white-space:nowrap;text-align:left;padding:0;max-width:none!important}
+.fc-matchhead24{text-align:center;padding:14px 8px!important}
+.fc-matchhead24 h2{overflow-wrap:anywhere;font-size:17px;margin:10px 4px}
+.fc-score24{font-size:30px;color:#876334;display:block;margin:8px 0 2px;font-variant-numeric:tabular-nums}
+.fc-detailtabs24{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;border-radius:10px;background:#eae7e1;padding:4px;margin:10px 0}
+.fc-detailtabs24 button{font-size:clamp(10px,3vw,12px);white-space:nowrap;background:transparent;border-radius:6px;padding:9px 1px;min-width:0}
+.fc-regsum24,.fc-three24{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:7px 0 10px}
+.fc-regsum24>div,.fc-three24>div{background:white;border:1px solid #e9e2d6;border-radius:9px;padding:10px 3px;text-align:center;min-width:0}
+.fc-regsum24 small,.fc-three24 small{display:block;font-size:clamp(10px,3vw,12px);white-space:nowrap;margin-bottom:5px}
+.fc-regsum24 b{display:block;font-size:20px}
+.fc-three24 b{display:block;font-size:clamp(10px,3.35vw,15px);font-variant-numeric:tabular-nums;white-space:nowrap;letter-spacing:-.3px}
+.fc-three24>div:last-child{background:#eee6d7}.fc-gold24{color:#86632f}.fc-green24{color:#176b45}
+.fc-darkthree24>div,.fc-darkthree24>div:last-child{background:#2b2925;border-color:#41403a;color:white}
+.fc-darkthree24 b{font-size:22px;color:white}
+.fc-tools24{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin:4px 0}
+.fc-tools24 button{font-size:12px;padding:8px 7px;border:1px solid #e6e0d5;border-radius:8px;white-space:nowrap}
+.fc-tools24 .primary{margin:0;width:auto;flex:1}
+.fc-reggroup24{border:1px solid #e7e1d6;border-radius:10px;background:white;padding:0 9px;margin:8px 0}
+.fc-reggroup24 summary{display:flex;align-items:center;justify-content:space-between;gap:5px;padding:12px 0;font-size:13px;color:#876334}
+.fc-reggroup24 summary>small{color:#767168}
+.fc-regrow24{border-top:1px solid #efebe5;padding:6px 0 8px}
+.fc-regrow24 .fc-line24>b{white-space:normal;overflow-wrap:anywhere;line-height:1.4}
+.fc-regrow24 .fc-line24 small{white-space:nowrap;font-size:11px}
+.fc-regbuttons24{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.fc-regbuttons24 button{font-size:11px;padding:8px 2px;white-space:nowrap;border:1px solid #eee8df;color:#6e675e;background:#faf9f7;border-radius:6px}
+.fc-reg-yes.on{color:#176b45;background:#e4f2e8;border-color:#c4e0cb;font-weight:650}
+.fc-reg-no.on{color:#a1271b;background:#f9e7e5;border-color:#edc9c5;font-weight:650}
+.fc-reg-later.on{color:#8c632d;background:#f6edda;border-color:#e8d7b3;font-weight:650}
+.fc-slot24{display:block;width:100%;box-sizing:border-box;border:1px solid #e5dfd4;background:white;border-radius:9px;overflow:hidden;margin:7px 0}
+.fc-slot24 header{display:flex;width:100%;align-items:center;justify-content:space-between;background:#171717;color:#d6b479;gap:8px;font-size:13px;line-height:1.4;padding:10px 11px}
+.fc-slot24 header b{font-weight:650}
+.fc-slotname24,.fc-slotempty24{width:100%;display:flex;align-items:center;gap:8px;min-height:36px;padding:9px 11px;border:0;border-bottom:1px solid #f0ede8;background:white;text-align:left;font-size:14px;border-radius:0;color:#171717}
+.fc-slotname24 b{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow-x:auto}
+.fc-slotname24 small{color:#8c6432;margin-left:auto}
+.fc-slotname24:disabled{opacity:1}
+.fc-slotempty24{color:#99938a}.fc-slot24>:last-child{border-bottom:0}
+.fc-scoreinputs24{display:grid;grid-template-columns:minmax(0,1fr) 16px minmax(0,1fr);align-items:end;gap:5px;text-align:center}
+.fc-scoreinputs24 label{font-size:12px;overflow-wrap:anywhere}
+.fc-scoreinputs24 input{text-align:center;background:#f6f3ee;font-weight:700;font-size:24px!important;min-height:45px;margin-bottom:0}
+.fc-scoreinputs24>b{padding-bottom:14px}
+.fc-resulttable24{min-width:340px}.fc-resulttable24 input[type=number]{display:block;width:54px;text-align:center;margin:0 auto;padding:4px 2px;min-height:35px;font-size:16px!important}.fc-resulttable24 input[type=checkbox]{width:18px;height:18px}
+.fc-resulttable24 small{font-size:10px;font-weight:400}
+.fc-help24{font-size:12px;color:#68645e;line-height:1.5}
+.fc-payrow24 .fc-line24+ .fc-line24{border-top:1px solid #f0ebe4;margin-top:5px;padding-top:6px;flex-wrap:wrap}
+.fc-payrow24 .fc-tools24{margin:0;margin-left:auto}
+.fc-tick24{color:#176b45;background:#e5f2e8;border:1px solid #cde1d3;font-weight:650;white-space:nowrap;padding:9px}
+.fc-balance24 .fc-line24,.fc-report24 .fc-line24{padding:8px 0;border-bottom:1px solid #efebe4;font-size:13px}
+.fc-report24{padding:12px!important}
+.fc-report24 header{text-align:center;border-bottom:1px solid #e3dbce;padding:4px 0 12px}
+.fc-report24 header small:first-child{font-weight:700;letter-spacing:1px;color:#86632f;text-transform:uppercase}
+.fc-report24 header b{display:block;font-size:15px;overflow-wrap:anywhere;margin:4px 0}
+.fc-report24 header h2{font-size:22px}
+.fc-report24 h3{background:#171717;color:#d6b479;padding:8px;border-radius:5px;margin:13px 0 3px}
+.fc-break24{display:flex;flex-direction:column;gap:4px;padding:8px 0;border-bottom:1px solid #eee9e0}
+.fc-break24 b{font-size:13px}.fc-break24 span{font-size:clamp(11px,3.6vw,14px);white-space:nowrap;font-variant-numeric:tabular-nums}
+.fc-net24{margin-top:10px;padding:2px 8px;background:#eee6d7;border-radius:8px}.fc-net24.negative{background:#fae6e3;color:#a1271b}
+.fc-costrow24{display:grid;grid-template-columns:minmax(0,1fr) 110px auto;gap:8px;align-items:center;border-bottom:1px solid #ebe6df;padding:6px 0}
+.fc-costrow24 label{font-size:12px}.fc-costrow24 input{margin-top:4px;margin-bottom:0}.fc-costrow24 label span{font-size:14px;font-weight:600;color:#171717}
+.fc-check24{display:flex;align-items:center;gap:9px;padding:13px 0;font-size:14px;color:#171717}
+.fc-period24{display:flex;align-items:center;gap:6px;margin:5px 0 10px}.fc-period24 input{width:124px;margin:0;min-width:0;padding:5px}
+.fc-statstable24{min-width:490px}.fc-statstable24 th,.fc-statstable24 td{padding:9px 5px}
+.fc-debtline24{border-top:1px solid #eee9e0;font-size:13px}.fc-debtline24 button{background:#f1e9da;color:#86632f;font-size:12px;padding:7px 10px}
+.fc-textdanger24{color:#a1271b;font-size:12px;display:block;margin:16px auto;background:none}
+.fc24 button:disabled{opacity:.7;cursor:default}
+@media(max-width:350px){.fc-table24 th,.fc-table24 td{padding:9px 4px}.fc-table24{min-width:320px}.fc-regbuttons24 button{font-size:10px}.fc-three24 b{font-size:10px}.fc-date24{white-space:normal}.fc-tools24 button{font-size:11px}.fc-sort24 select{max-width:112px}}
+
+</style><main id="app">Đang mở 4LIFE…</main><nav class="nav" id="nav"></nav><dialog id="modal"></dialog><div id="toast" hidden></div><script src="app.js?v=2.4"></script></html>
